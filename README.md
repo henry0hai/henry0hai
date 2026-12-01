@@ -26,15 +26,15 @@ I'm Henry Hai - a Full Stack Developer!
 [![Update README](https://github.com/henry0hai/henry0hai/actions/workflows/udpateReadme.yml/badge.svg)](https://github.com/henry0hai/henry0hai/actions/workflows/udpateReadme.yml)
 (Update every **hour**)
 <!-- CURRENT_WEATHER:START -->
-**Current City**: Ho Chi Minh City - *30/11/2026*
+**Current City**: Ho Chi Minh City - *01/12/2026*
 
-**Condition**: Cloudy, <img src="https://cdn.weatherapi.com/weather/64x64/night/119.png"/>
+**Condition**: Patchy rain nearby, <img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"/>
 
-**Current temperature**: 25.20 °C, **Feels like**: 29.50 °C, **Humidity**: 90%
+**Current temperature**: 29.50 °C, **Feels like**: 34.60 °C, **Humidity**: 73%
 
-**Wind**: 4.30 km/h, 41°, *NE*
+**Wind**: 5.40 km/h, 168°, *SSE*
 
-**Pressure**: 1013.00 mb
+**Pressure**: 1012.00 mb
 
 **Sunrise**: 05:56 AM
 
@@ -48,7 +48,7 @@ I'm Henry Hai - a Full Stack Developer!
 
 **Moon Illumination**: 45
 
-**Updated at**: 2026-12-01 03:45 (GMT+7)<!-- CURRENT_WEATHER:END -->
+**Updated at**: 2026-12-01 17:15 (GMT+7)<!-- CURRENT_WEATHER:END -->
 
 ## 🌤️ / 🌧️ Forecast Weather
 <!-- FORECAST_WEATHER:START -->
@@ -63,58 +63,58 @@ I'm Henry Hai - a Full Stack Developer!
 			<th>Chance of Rain</th>
 		</tr>
 				<tr>
-					<td>04:00</td>
-					<td>Cloudy</td>
-					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/119.png'/></td>
-					<td>25.10 °C</td>
-					<td>29.80 °C</td>
-					<td>4.30 km/h</td>
-					<td>25 %</td>
-				</tr>
-				<tr>
-					<td>05:00</td>
-					<td>Cloudy</td>
-					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/119.png'/></td>
-					<td>25.10 °C</td>
-					<td>29.70 °C</td>
-					<td>4.70 km/h</td>
-					<td>24 %</td>
-				</tr>
-				<tr>
-					<td>06:00</td>
-					<td>Cloudy</td>
-					<td><img src='https://cdn.weatherapi.com/weather/64x64/day/119.png'/></td>
-					<td>25.10 °C</td>
-					<td>29.60 °C</td>
-					<td>5.00 km/h</td>
-					<td>24 %</td>
-				</tr>
-				<tr>
-					<td>07:00</td>
-					<td>Cloudy</td>
-					<td><img src='https://cdn.weatherapi.com/weather/64x64/day/119.png'/></td>
-					<td>25.60 °C</td>
-					<td>29.30 °C</td>
+					<td>18:00</td>
+					<td>Patchy rain nearby</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/176.png'/></td>
+					<td>28.40 °C</td>
+					<td>32.90 °C</td>
 					<td>5.40 km/h</td>
-					<td>25 %</td>
-				</tr>
-				<tr>
-					<td>08:00</td>
-					<td>Overcast</td>
-					<td><img src='https://cdn.weatherapi.com/weather/64x64/day/122.png'/></td>
-					<td>27.10 °C</td>
-					<td>30.30 °C</td>
-					<td>5.00 km/h</td>
 					<td>22 %</td>
 				</tr>
 				<tr>
-					<td>09:00</td>
-					<td>Overcast</td>
-					<td><img src='https://cdn.weatherapi.com/weather/64x64/day/122.png'/></td>
-					<td>28.60 °C</td>
-					<td>32.80 °C</td>
-					<td>4.70 km/h</td>
-					<td>19 %</td>
+					<td>19:00</td>
+					<td>Smoky haze</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/149.png'/></td>
+					<td>27.60 °C</td>
+					<td>31.70 °C</td>
+					<td>5.00 km/h</td>
+					<td>15 %</td>
+				</tr>
+				<tr>
+					<td>20:00</td>
+					<td>Smoky haze</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/149.png'/></td>
+					<td>27.30 °C</td>
+					<td>31.10 °C</td>
+					<td>5.00 km/h</td>
+					<td>16 %</td>
+				</tr>
+				<tr>
+					<td>21:00</td>
+					<td>Smoky haze</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/149.png'/></td>
+					<td>27.10 °C</td>
+					<td>30.60 °C</td>
+					<td>4.30 km/h</td>
+					<td>16 %</td>
+				</tr>
+				<tr>
+					<td>22:00</td>
+					<td>Smoky haze</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/149.png'/></td>
+					<td>26.90 °C</td>
+					<td>30.30 °C</td>
+					<td>4.00 km/h</td>
+					<td>16 %</td>
+				</tr>
+				<tr>
+					<td>23:00</td>
+					<td>Smoky haze</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/149.png'/></td>
+					<td>26.70 °C</td>
+					<td>30.30 °C</td>
+					<td>2.50 km/h</td>
+					<td>16 %</td>
 				</tr>
 </table>
 <!-- FORECAST_WEATHER:END -->
