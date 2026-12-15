@@ -26,15 +26,15 @@ I'm Henry Hai - a Full Stack Developer!
 [![Update README](https://github.com/henry0hai/henry0hai/actions/workflows/udpateReadme.yml/badge.svg)](https://github.com/henry0hai/henry0hai/actions/workflows/udpateReadme.yml)
 (Update every **hour**)
 <!-- CURRENT_WEATHER:START -->
-**Current City**: Ho Chi Minh City - *14/12/2026*
+**Current City**: Ho Chi Minh City - *15/12/2026*
 
 **Condition**: Overcast, <img src="https://cdn.weatherapi.com/weather/64x64/night/122.png"/>
 
-**Current temperature**: 25.30 °C, **Feels like**: 28.60 °C, **Humidity**: 81%
+**Current temperature**: 26.80 °C, **Feels like**: 29.10 °C, **Humidity**: 76%
 
-**Wind**: 5.00 km/h, 68°, *ENE*
+**Wind**: 8.30 km/h, 120°, *ESE*
 
-**Pressure**: 1011.00 mb
+**Pressure**: 1012.00 mb
 
 **Sunrise**: 06:03 AM
 
@@ -48,7 +48,7 @@ I'm Henry Hai - a Full Stack Developer!
 
 **Moon Illumination**: 47
 
-**Updated at**: 2026-12-15 05:00 (GMT+7)<!-- CURRENT_WEATHER:END -->
+**Updated at**: 2026-12-15 23:15 (GMT+7)<!-- CURRENT_WEATHER:END -->
 
 ## 🌤️ / 🌧️ Forecast Weather
 <!-- FORECAST_WEATHER:START -->
@@ -62,50 +62,5 @@ I'm Henry Hai - a Full Stack Developer!
 			<th>Wind</th>
 			<th>Chance of Rain</th>
 		</tr>
-				<tr>
-					<td>06:00</td>
-					<td>Overcast</td>
-					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/122.png'/></td>
-					<td>25.40 °C</td>
-					<td>28.60 °C</td>
-					<td>5.40 km/h</td>
-					<td>24 %</td>
-				</tr>
-				<tr>
-					<td>07:00</td>
-					<td>Overcast</td>
-					<td><img src='https://cdn.weatherapi.com/weather/64x64/day/122.png'/></td>
-					<td>25.90 °C</td>
-					<td>28.80 °C</td>
-					<td>5.40 km/h</td>
-					<td>24 %</td>
-				</tr>
-				<tr>
-					<td>08:00</td>
-					<td>Overcast</td>
-					<td><img src='https://cdn.weatherapi.com/weather/64x64/day/122.png'/></td>
-					<td>27.60 °C</td>
-					<td>30.60 °C</td>
-					<td>5.80 km/h</td>
-					<td>21 %</td>
-				</tr>
-				<tr>
-					<td>09:00</td>
-					<td>Overcast</td>
-					<td><img src='https://cdn.weatherapi.com/weather/64x64/day/122.png'/></td>
-					<td>29.30 °C</td>
-					<td>33.40 °C</td>
-					<td>5.80 km/h</td>
-					<td>18 %</td>
-				</tr>
-				<tr>
-					<td>10:00</td>
-					<td>Overcast</td>
-					<td><img src='https://cdn.weatherapi.com/weather/64x64/day/122.png'/></td>
-					<td>30.90 °C</td>
-					<td>35.90 °C</td>
-					<td>6.10 km/h</td>
-					<td>15 %</td>
-				</tr>
 </table>
 <!-- FORECAST_WEATHER:END -->
