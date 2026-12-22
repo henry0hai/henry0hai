@@ -28,27 +28,27 @@ I'm Henry Hai - a Full Stack Developer!
 <!-- CURRENT_WEATHER:START -->
 **Current City**: Ho Chi Minh City - *22/12/2026*
 
-**Condition**: Smoky haze, <img src="https://cdn.weatherapi.com/weather/64x64/night/149.png"/>
+**Condition**: Overcast, <img src="https://cdn.weatherapi.com/weather/64x64/night/122.png"/>
 
-**Current temperature**: 26.90 °C, **Feels like**: 29.40 °C, **Humidity**: 77%
+**Current temperature**: 24.40 °C, **Feels like**: 27.50 °C, **Humidity**: 77%
 
-**Wind**: 3.60 km/h, 319°, *NW*
+**Wind**: 4.00 km/h, 10°, *N*
 
-**Pressure**: 1013.00 mb
+**Pressure**: 1011.00 mb
 
 **Sunrise**: 06:07 AM
 
-**Sunset**: 05:36 PM
+**Sunset**: 05:37 PM
 
 **Moon Phase**: Full Moon
 
-**Moon Rise**: 03:35 PM
+**Moon Rise**: 04:35 PM
 
-**Moon Set**: 03:47 AM
+**Moon Set**: 04:49 AM
 
-**Moon Illumination**: 99
+**Moon Illumination**: 100
 
-**Updated at**: 2026-12-22 22:30 (GMT+7)<!-- CURRENT_WEATHER:END -->
+**Updated at**: 2026-12-23 04:00 (GMT+7)<!-- CURRENT_WEATHER:END -->
 
 ## 🌤️ / 🌧️ Forecast Weather
 <!-- FORECAST_WEATHER:START -->
@@ -63,13 +63,49 @@ I'm Henry Hai - a Full Stack Developer!
 			<th>Chance of Rain</th>
 		</tr>
 				<tr>
-					<td>23:00</td>
-					<td>Mist</td>
-					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/143.png'/></td>
-					<td>26.60 °C</td>
-					<td>29.00 °C</td>
+					<td>05:00</td>
+					<td>Overcast</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/122.png'/></td>
+					<td>24.40 °C</td>
+					<td>27.50 °C</td>
 					<td>4.00 km/h</td>
+					<td>21 %</td>
+				</tr>
+				<tr>
+					<td>06:00</td>
+					<td>Smoky haze</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/149.png'/></td>
+					<td>24.40 °C</td>
+					<td>27.60 °C</td>
+					<td>3.60 km/h</td>
+					<td>21 %</td>
+				</tr>
+				<tr>
+					<td>07:00</td>
+					<td>Smoky haze</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/day/149.png'/></td>
+					<td>24.80 °C</td>
+					<td>28.20 °C</td>
+					<td>2.90 km/h</td>
 					<td>19 %</td>
+				</tr>
+				<tr>
+					<td>08:00</td>
+					<td>Smoky haze</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/day/149.png'/></td>
+					<td>26.60 °C</td>
+					<td>28.70 °C</td>
+					<td>1.40 km/h</td>
+					<td>17 %</td>
+				</tr>
+				<tr>
+					<td>09:00</td>
+					<td>Smoky haze</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/day/149.png'/></td>
+					<td>28.40 °C</td>
+					<td>30.80 °C</td>
+					<td>1.40 km/h</td>
+					<td>15 %</td>
 				</tr>
 </table>
 <!-- FORECAST_WEATHER:END -->
