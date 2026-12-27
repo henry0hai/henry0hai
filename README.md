@@ -30,11 +30,11 @@ I'm Henry Hai - a Full Stack Developer!
 
 **Condition**: Cloudy, <img src="https://cdn.weatherapi.com/weather/64x64/day/119.png"/>
 
-**Current temperature**: 25.10 °C, **Feels like**: 25.30 °C, **Humidity**: 62%
+**Current temperature**: 31.00 °C, **Feels like**: 32.10 °C, **Humidity**: 47%
 
-**Wind**: 11.90 km/h, 10°, *N*
+**Wind**: 10.80 km/h, 354°, *N*
 
-**Pressure**: 1015.00 mb
+**Pressure**: 1012.00 mb
 
 **Sunrise**: 06:09 AM
 
@@ -48,7 +48,7 @@ I'm Henry Hai - a Full Stack Developer!
 
 **Moon Illumination**: 81
 
-**Updated at**: 2026-12-27 08:00 (GMT+7)<!-- CURRENT_WEATHER:END -->
+**Updated at**: 2026-12-27 15:15 (GMT+7)<!-- CURRENT_WEATHER:END -->
 
 ## 🌤️ / 🌧️ Forecast Weather
 <!-- FORECAST_WEATHER:START -->
@@ -63,49 +63,58 @@ I'm Henry Hai - a Full Stack Developer!
 			<th>Chance of Rain</th>
 		</tr>
 				<tr>
-					<td>09:00</td>
-					<td>Overcast</td>
-					<td><img src='https://cdn.weatherapi.com/weather/64x64/day/122.png'/></td>
-					<td>26.50 °C</td>
-					<td>27.30 °C</td>
-					<td>11.20 km/h</td>
-					<td>12 %</td>
-				</tr>
-				<tr>
-					<td>10:00</td>
-					<td>Overcast</td>
-					<td><img src='https://cdn.weatherapi.com/weather/64x64/day/122.png'/></td>
-					<td>27.90 °C</td>
-					<td>28.70 °C</td>
-					<td>11.20 km/h</td>
-					<td>12 %</td>
-				</tr>
-				<tr>
-					<td>11:00</td>
-					<td>Overcast</td>
-					<td><img src='https://cdn.weatherapi.com/weather/64x64/day/122.png'/></td>
-					<td>29.00 °C</td>
-					<td>29.90 °C</td>
-					<td>11.20 km/h</td>
-					<td>12 %</td>
-				</tr>
-				<tr>
-					<td>12:00</td>
-					<td>Overcast</td>
-					<td><img src='https://cdn.weatherapi.com/weather/64x64/day/122.png'/></td>
-					<td>30.00 °C</td>
-					<td>31.00 °C</td>
-					<td>11.20 km/h</td>
-					<td>11 %</td>
-				</tr>
-				<tr>
-					<td>13:00</td>
-					<td>Overcast</td>
-					<td><img src='https://cdn.weatherapi.com/weather/64x64/day/122.png'/></td>
+					<td>16:00</td>
+					<td>Cloudy</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/day/119.png'/></td>
 					<td>30.80 °C</td>
-					<td>32.00 °C</td>
-					<td>11.50 km/h</td>
+					<td>31.90 °C</td>
+					<td>9.40 km/h</td>
+					<td>8 %</td>
+				</tr>
+				<tr>
+					<td>17:00</td>
+					<td>Cloudy</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/day/119.png'/></td>
+					<td>29.70 °C</td>
+					<td>31.00 °C</td>
+					<td>6.10 km/h</td>
+					<td>9 %</td>
+				</tr>
+				<tr>
+					<td>18:00</td>
+					<td>Cloudy</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/119.png'/></td>
+					<td>28.20 °C</td>
+					<td>29.40 °C</td>
+					<td>4.00 km/h</td>
+					<td>10 %</td>
+				</tr>
+				<tr>
+					<td>19:00</td>
+					<td>Cloudy</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/119.png'/></td>
+					<td>27.10 °C</td>
+					<td>28.40 °C</td>
+					<td>3.20 km/h</td>
 					<td>11 %</td>
+				</tr>
+				<tr>
+					<td>20:00</td>
+					<td>Smoky haze</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/149.png'/></td>
+					<td>26.50 °C</td>
+					<td>28.00 °C</td>
+					<td>3.20 km/h</td>
+					<td>12 %</td>
+				</tr>
+				<tr>
+					<td>21:00</td>
+					<td>Cloudy</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/119.png'/></td>
+					<td>25.80 °C</td>
+					<td>27.60 °C</td>
+					<td>4.30 km/h</td>
+					<td>13 %</td>
 				</tr>
 </table>
 <!-- FORECAST_WEATHER:END -->
