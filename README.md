@@ -28,13 +28,13 @@ I'm Henry Hai - a Full Stack Developer!
 <!-- CURRENT_WEATHER:START -->
 **Current City**: Ho Chi Minh City - *27/12/2026*
 
-**Condition**: Overcast, <img src="https://cdn.weatherapi.com/weather/64x64/night/122.png"/>
+**Condition**: Cloudy, <img src="https://cdn.weatherapi.com/weather/64x64/night/119.png"/>
 
-**Current temperature**: 25.40 °C, **Feels like**: 26.50 °C, **Humidity**: 62%
+**Current temperature**: 22.60 °C, **Feels like**: 23.40 °C, **Humidity**: 67%
 
-**Wind**: 8.30 km/h, 346°, *NNW*
+**Wind**: 6.80 km/h, 336°, *NNW*
 
-**Pressure**: 1016.00 mb
+**Pressure**: 1014.00 mb
 
 **Sunrise**: 06:09 AM
 
@@ -42,13 +42,13 @@ I'm Henry Hai - a Full Stack Developer!
 
 **Moon Phase**: Waning Gibbous
 
-**Moon Rise**: 08:51 PM
+**Moon Rise**: 09:48 PM
 
-**Moon Set**: 08:48 AM
+**Moon Set**: 09:37 AM
 
-**Moon Illumination**: 81
+**Moon Illumination**: 72
 
-**Updated at**: 2026-12-27 22:45 (GMT+7)<!-- CURRENT_WEATHER:END -->
+**Updated at**: 2026-12-28 03:15 (GMT+7)<!-- CURRENT_WEATHER:END -->
 
 ## 🌤️ / 🌧️ Forecast Weather
 <!-- FORECAST_WEATHER:START -->
@@ -63,12 +63,57 @@ I'm Henry Hai - a Full Stack Developer!
 			<th>Chance of Rain</th>
 		</tr>
 				<tr>
-					<td>23:00</td>
+					<td>04:00</td>
+					<td>Cloudy</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/119.png'/></td>
+					<td>22.20 °C</td>
+					<td>23.00 °C</td>
+					<td>6.50 km/h</td>
+					<td>12 %</td>
+				</tr>
+				<tr>
+					<td>05:00</td>
+					<td>Cloudy</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/119.png'/></td>
+					<td>22.10 °C</td>
+					<td>23.10 °C</td>
+					<td>5.80 km/h</td>
+					<td>14 %</td>
+				</tr>
+				<tr>
+					<td>06:00</td>
 					<td>Overcast</td>
 					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/122.png'/></td>
-					<td>24.80 °C</td>
-					<td>25.60 °C</td>
-					<td>8.30 km/h</td>
+					<td>22.00 °C</td>
+					<td>23.10 °C</td>
+					<td>5.80 km/h</td>
+					<td>16 %</td>
+				</tr>
+				<tr>
+					<td>07:00</td>
+					<td>Overcast</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/day/122.png'/></td>
+					<td>22.10 °C</td>
+					<td>23.40 °C</td>
+					<td>5.40 km/h</td>
+					<td>18 %</td>
+				</tr>
+				<tr>
+					<td>08:00</td>
+					<td>Overcast</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/day/122.png'/></td>
+					<td>23.50 °C</td>
+					<td>24.90 °C</td>
+					<td>5.40 km/h</td>
+					<td>16 %</td>
+				</tr>
+				<tr>
+					<td>09:00</td>
+					<td>Overcast</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/day/122.png'/></td>
+					<td>24.90 °C</td>
+					<td>26.40 °C</td>
+					<td>5.40 km/h</td>
 					<td>14 %</td>
 				</tr>
 </table>
