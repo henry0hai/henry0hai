@@ -28,27 +28,27 @@ I'm Henry Hai - a Full Stack Developer!
 <!-- CURRENT_WEATHER:START -->
 **Current City**: Ho Chi Minh City - *31/12/2026*
 
-**Condition**: Partly Cloudy, <img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"/>
+**Condition**: Partly Cloudy, <img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"/>
 
-**Current temperature**: 31.00 °C, **Feels like**: 34.40 °C, **Humidity**: 58%
+**Current temperature**: 25.40 °C, **Feels like**: 28.90 °C, **Humidity**: 86%
 
-**Wind**: 8.60 km/h, 129°, *SE*
+**Wind**: 6.10 km/h, 137°, *SE*
 
-**Pressure**: 1009.00 mb
+**Pressure**: 1012.00 mb
 
 **Sunrise**: 06:11 AM
 
 **Sunset**: 05:41 PM
 
-**Moon Phase**: Last Quarter
+**Moon Phase**: Waning Crescent
 
-**Moon Rise**: Does not rise today
+**Moon Rise**: 12:27 AM
 
-**Moon Set**: 11:46 AM
+**Moon Set**: 12:29 PM
 
-**Moon Illumination**: 40
+**Moon Illumination**: 30
 
-**Updated at**: 2026-12-31 17:15 (GMT+7)<!-- CURRENT_WEATHER:END -->
+**Updated at**: 2027-01-01 01:15 (GMT+7)<!-- CURRENT_WEATHER:END -->
 
 ## 🌤️ / 🌧️ Forecast Weather
 <!-- FORECAST_WEATHER:START -->
@@ -63,57 +63,57 @@ I'm Henry Hai - a Full Stack Developer!
 			<th>Chance of Rain</th>
 		</tr>
 				<tr>
-					<td>18:00</td>
-					<td>Partly Cloudy</td>
-					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/116.png'/></td>
+					<td>02:00</td>
+					<td>Cloudy</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/119.png'/></td>
+					<td>25.20 °C</td>
 					<td>28.90 °C</td>
-					<td>32.10 °C</td>
-					<td>11.20 km/h</td>
-					<td>8 %</td>
+					<td>6.10 km/h</td>
+					<td>19 %</td>
 				</tr>
 				<tr>
-					<td>19:00</td>
+					<td>03:00</td>
+					<td>Cloudy</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/119.png'/></td>
+					<td>25.10 °C</td>
+					<td>29.00 °C</td>
+					<td>5.80 km/h</td>
+					<td>20 %</td>
+				</tr>
+				<tr>
+					<td>04:00</td>
+					<td>Cloudy</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/119.png'/></td>
+					<td>25.00 °C</td>
+					<td>29.10 °C</td>
+					<td>5.40 km/h</td>
+					<td>20 %</td>
+				</tr>
+				<tr>
+					<td>05:00</td>
 					<td>Partly Cloudy</td>
 					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/116.png'/></td>
-					<td>27.50 °C</td>
-					<td>30.20 °C</td>
-					<td>13.70 km/h</td>
-					<td>9 %</td>
+					<td>24.90 °C</td>
+					<td>29.10 °C</td>
+					<td>5.40 km/h</td>
+					<td>19 %</td>
 				</tr>
 				<tr>
-					<td>20:00</td>
-					<td>Clear</td>
-					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/113.png'/></td>
-					<td>26.90 °C</td>
-					<td>29.30 °C</td>
-					<td>13.00 km/h</td>
-					<td>9 %</td>
-				</tr>
-				<tr>
-					<td>21:00</td>
-					<td>Clear</td>
-					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/113.png'/></td>
-					<td>26.50 °C</td>
-					<td>28.80 °C</td>
-					<td>12.20 km/h</td>
-					<td>9 %</td>
-				</tr>
-				<tr>
-					<td>22:00</td>
-					<td>Clear</td>
-					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/113.png'/></td>
-					<td>26.10 °C</td>
-					<td>28.40 °C</td>
-					<td>11.20 km/h</td>
-					<td>9 %</td>
-				</tr>
-				<tr>
-					<td>23:00</td>
+					<td>06:00</td>
 					<td>Partly Cloudy</td>
 					<td><img src='https://cdn.weatherapi.com/weather/64x64/night/116.png'/></td>
-					<td>25.90 °C</td>
-					<td>28.40 °C</td>
-					<td>9.70 km/h</td>
+					<td>24.90 °C</td>
+					<td>29.10 °C</td>
+					<td>5.00 km/h</td>
+					<td>17 %</td>
+				</tr>
+				<tr>
+					<td>07:00</td>
+					<td>Partly Cloudy</td>
+					<td><img src='https://cdn.weatherapi.com/weather/64x64/day/116.png'/></td>
+					<td>25.20 °C</td>
+					<td>28.90 °C</td>
+					<td>5.40 km/h</td>
 					<td>15 %</td>
 				</tr>
 </table>
